@@ -207,4 +207,13 @@
 ;; (afficher-aide)                       ;; Afficher l'aide
 ;; (exemple-principal)                  ;; Exemple
 
+;; Charger et exécuter le générateur d'exemple statique (HTML/SVG)
+(format t "Chargement du générateur d'exemple statique...~%")
+(load "generer_exemple_sortie.lisp")
+(in-package :generer-exemple-sortie)
+(generer-exemple-sortie "exemple_sortie_from_quickstart.html")
+
+;; Revenir au package principal
+(in-package :ferraillage-poteau)
+
 (format t "~%Programme terminé.~%~%")
